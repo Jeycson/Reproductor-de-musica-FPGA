@@ -1,0 +1,317 @@
+Copyright 1986-2014 Xilinx, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2014.2 (win64) Build 932637 Wed Jun 11 13:33:10 MDT 2014
+| Date         : Mon Jun 24 11:17:44 2024
+| Host         : JM running 64-bit major release  (build 9200)
+| Command      : report_clock_utilization -file Modulo_Principal_clock_utilization_placed.rpt
+| Design       : Modulo_Principal
+| Device       : xc7a100t
+----------------------------------------------------------------------------------------------
+
+Clock Utilization Report
+
+Table of Contents
+-----------------
+1. Clock Primitive Utilization
+2. Details of Global Clocks
+3. Details of Regional Clocks
+4. Details of Multi-Regional Clocks
+5. Details of I/O Clocks
+6. Details of Local Clocks
+7. Clock Regions : Key Resource Utilization
+8. Net wise resources used in clock region X0Y1
+9. Net wise resources used in clock region X1Y1
+10. Net wise resources used in clock region X0Y2
+11. Net wise resources used in clock region X1Y2
+
+1. Clock Primitive Utilization
+------------------------------
+
++-------+------+-----------+-----------+
+| Type  | Used | Available | Num Fixed |
++-------+------+-----------+-----------+
+| BUFG  |   14 |        32 |         0 |
+| BUFH  |    0 |        96 |         0 |
+| BUFIO |    0 |        24 |         0 |
+| MMCM  |    2 |         6 |         0 |
+| PLL   |    0 |         6 |         0 |
+| BUFR  |    0 |        24 |         0 |
+| BUFMR |    0 |        12 |         0 |
++-------+------+-----------+-----------+
+
+
+2. Details of Global Clocks
+---------------------------
+
++-------+---------------------+--------------------------------+--------------+-------+---------------+-----------+
+|       |                     |                                |   Num Loads  |       |               |           |
++-------+---------------------+--------------------------------+------+-------+-------+---------------+-----------+
+| Index | BUFG Cell           | Net Name                       | BELs | Sites | Fixed | MaxDelay (ns) | Skew (ns) |
++-------+---------------------+--------------------------------+------+-------+-------+---------------+-----------+
+|     1 | R1/inst/clkf_buf    | R1/inst/clkfbout_buf_clk_wiz_0 |    1 |     1 |    no |         1.727 |     0.086 |
+|     2 | R3/inst/clkf_buf    | R3/inst/clkfbout_buf_clk_wiz_2 |    1 |     1 |    no |         1.711 |     0.086 |
+|     3 | R1/inst/clkout1_buf | R1/inst/clk_out1               |   16 |     5 |    no |         1.881 |     0.164 |
+|     4 | R1/inst/clkout2_buf | R1/inst/clk_out2               |   16 |     5 |    no |         1.864 |     0.148 |
+|     5 | R1/inst/clkout3_buf | R1/inst/clk_out3               |   16 |     5 |    no |         1.840 |     0.152 |
+|     6 | R1/inst/clkout4_buf | R1/inst/clk_out4               |   16 |     5 |    no |         1.824 |     0.110 |
+|     7 | R1/inst/clkout5_buf | R1/inst/clk_out5               |   16 |     5 |    no |         1.881 |     0.149 |
+|     8 | R1/inst/clkout6_buf | R1/inst/clk_out6               |   16 |     5 |    no |         1.841 |     0.124 |
+|     9 | R1/inst/clkout7_buf | R1/inst/clk_out7               |   16 |     5 |    no |         1.850 |     0.153 |
+|    10 | R3/inst/clkout1_buf | R3/inst/clk_out1               |   16 |     5 |    no |         1.876 |     0.146 |
+|    11 | R3/inst/clkout2_buf | R3/inst/clk_out2               |   16 |     5 |    no |         1.835 |     0.149 |
+|    12 | R3/inst/clkout3_buf | R3/inst/clk_out3               |   16 |     5 |    no |         1.879 |     0.149 |
+|    13 | R3/inst/clkout4_buf | R3/inst/clk_out4               |   16 |     5 |    no |         1.839 |     0.113 |
+|    14 | R3/inst/clkout5_buf | R3/inst/clk_out5               |   23 |     7 |    no |         1.842 |     0.110 |
++-------+---------------------+--------------------------------+------+-------+-------+---------------+-----------+
+
+
++-------+-----------------------+----------------------------+--------------+-------+---------------+-----------+
+|       |                       |                            |   Num Loads  |       |               |           |
++-------+-----------------------+----------------------------+------+-------+-------+---------------+-----------+
+| Index | MMCM Cell             | Net Name                   | BELs | Sites | Fixed | MaxDelay (ns) | Skew (ns) |
++-------+-----------------------+----------------------------+------+-------+-------+---------------+-----------+
+|     1 | R1/inst/mmcm_adv_inst | R1/inst/clk_out1_clk_wiz_0 |    1 |     1 |    no |         1.719 |     0.086 |
+|     2 | R1/inst/mmcm_adv_inst | R1/inst/clk_out2_clk_wiz_0 |    1 |     1 |    no |         1.719 |     0.086 |
+|     3 | R1/inst/mmcm_adv_inst | R1/inst/clk_out3_clk_wiz_0 |    1 |     1 |    no |         1.719 |     0.086 |
+|     4 | R1/inst/mmcm_adv_inst | R1/inst/clk_out4_clk_wiz_0 |    1 |     1 |    no |         1.719 |     0.086 |
+|     5 | R1/inst/mmcm_adv_inst | R1/inst/clk_out5_clk_wiz_0 |    1 |     1 |    no |         1.719 |     0.086 |
+|     6 | R1/inst/mmcm_adv_inst | R1/inst/clk_out6_clk_wiz_0 |    1 |     1 |    no |         1.719 |     0.086 |
+|     7 | R1/inst/mmcm_adv_inst | R1/inst/clk_out7_clk_wiz_0 |    1 |     1 |    no |         1.719 |     0.086 |
+|     8 | R1/inst/mmcm_adv_inst | R1/inst/clkfbout_clk_wiz_0 |    1 |     1 |    no |         1.719 |     0.086 |
+|     9 | R3/inst/mmcm_adv_inst | R3/inst/clk_out1_clk_wiz_2 |    1 |     1 |    no |         1.719 |     0.086 |
+|    10 | R3/inst/mmcm_adv_inst | R3/inst/clk_out2_clk_wiz_2 |    1 |     1 |    no |         1.719 |     0.086 |
+|    11 | R3/inst/mmcm_adv_inst | R3/inst/clk_out3_clk_wiz_2 |    1 |     1 |    no |         1.719 |     0.086 |
+|    12 | R3/inst/mmcm_adv_inst | R3/inst/clk_out4_clk_wiz_2 |    1 |     1 |    no |         1.719 |     0.086 |
+|    13 | R3/inst/mmcm_adv_inst | R3/inst/clk_out5_clk_wiz_2 |    1 |     1 |    no |         1.719 |     0.086 |
+|    14 | R3/inst/mmcm_adv_inst | R3/inst/clkfbout_clk_wiz_2 |    1 |     1 |    no |         1.719 |     0.086 |
++-------+-----------------------+----------------------------+------+-------+-------+---------------+-----------+
+
+
+3. Details of Regional Clocks
+-----------------------------
+
+4. Details of Multi-Regional Clocks
+-----------------------------------
+
+5. Details of I/O Clocks
+------------------------
+
+6. Details of Local Clocks
+--------------------------
+
++-------+---------------+------------------+--------------+-------+---------------+-----------+
+|       |               |                  |   Num Loads  |       |               |           |
++-------+---------------+------------------+------+-------+-------+---------------+-----------+
+| Index | Local Clk Src | Net Name         | BELs | Sites | Fixed | MaxDelay (ns) | Skew (ns) |
++-------+---------------+------------------+------+-------+-------+---------------+-----------+
+|     1 | m1/m_reg_i_2  | m1/n_0_m_reg_i_2 |    1 |     1 |    no |         0.894 |     0.062 |
+|     2 | D/Clk_tmp_reg | D/Q              |   11 |     5 |    no |         2.977 |     2.370 |
++-------+---------------+------------------+------+-------+-------+---------------+-----------+
+
+
+7. Clock Regions : Key Resource Utilization
+-------------------------------------------
+
++-------------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+
+|                   | Global Clock |     BUFRs    |    BUFMRs    |    BUFIOs    |     MMCM     |      PLL     |      GT      |      PCI     |    ILOGIC    |    OLOGIC    |      FF      |     LUTM     |    RAMB18    |    RAMB36    |    DSP48E1   |
++-------------------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+
+| Clock Region Name | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail |
++-------------------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+
+| X0Y0              |    0 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 |    0 | 20800 |    0 |  2400 |    0 |    20 |    0 |    10 |    0 |    20 |
+| X1Y0              |    0 |    12 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     5 |    0 |     0 |    0 |     0 |    0 |     0 |    0 | 12000 |    0 |  2200 |    0 |    40 |    0 |    20 |    0 |    40 |
+| X0Y1              |    9 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 |  150 | 16000 |    0 |  2400 |    0 |    20 |    0 |    10 |    0 |    20 |
+| X1Y1              |    1 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    1 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 |    0 | 15200 |    0 |  2600 |    0 |    60 |    0 |    30 |    0 |    40 |
+| X0Y2              |    5 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 |   59 | 16000 |    0 |  2400 |    0 |    20 |    0 |    10 |    0 |    20 |
+| X1Y2              |    1 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    1 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 |    0 | 15200 |    0 |  2600 |    0 |    60 |    0 |    30 |    0 |    40 |
+| X0Y3              |    0 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 |    0 | 20800 |    0 |  2400 |    0 |    20 |    0 |    10 |    0 |    20 |
+| X1Y3              |    0 |    12 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     5 |    0 |     1 |    0 |     0 |    0 |     0 |    0 | 10800 |    0 |  2000 |    0 |    30 |    0 |    15 |    0 |    40 |
++-------------------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+
+* RAMB36 site can be used as two RAMB18/FIFO18 sites
+
+
+8. Net wise resources used in clock region X0Y1
+-----------------------------------------------
+
++-------------+-------------+-------+-----------+----------+---------+-----------+---------+---------+-----+-------+----------+------------------+
+| Source Type | BUFHCE Site | Fixed | MMCM Pins | PLL Pins | GT Pins | BRAM Pins | ILOGICs | OLOGICs | FFs | LUTMs | DSP48E1s |  Clock Net Name  |
++-------------+-------------+-------+-----------+----------+---------+-----------+---------+---------+-----+-------+----------+------------------+
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |   8 |     0 |        0 | R1/inst/clk_out1 |
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |  13 |     0 |        0 | R1/inst/clk_out6 |
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |  16 |     0 |        0 | R1/inst/clk_out3 |
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |  16 |     0 |        0 | R1/inst/clk_out5 |
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |  16 |     0 |        0 | R3/inst/clk_out1 |
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |  16 |     0 |        0 | R3/inst/clk_out2 |
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |  16 |     0 |        0 | R3/inst/clk_out3 |
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |  16 |     0 |        0 | R3/inst/clk_out4 |
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |  23 |     0 |        0 | R3/inst/clk_out5 |
++-------------+-------------+-------+-----------+----------+---------+-----------+---------+---------+-----+-------+----------+------------------+
+
+
+9. Net wise resources used in clock region X1Y1
+-----------------------------------------------
+
++-------------+-------------+-------+-----------+----------+---------+-----------+---------+---------+-----+-------+----------+--------------------------------+
+| Source Type | BUFHCE Site | Fixed | MMCM Pins | PLL Pins | GT Pins | BRAM Pins | ILOGICs | OLOGICs | FFs | LUTMs | DSP48E1s |         Clock Net Name         |
++-------------+-------------+-------+-----------+----------+---------+-----------+---------+---------+-----+-------+----------+--------------------------------+
+| BUFG        |     ---     |   no  |         1 |        0 |       0 |         0 |       0 |       0 |   0 |     0 |        0 | R1/inst/clkfbout_buf_clk_wiz_0 |
++-------------+-------------+-------+-----------+----------+---------+-----------+---------+---------+-----+-------+----------+--------------------------------+
+
+
+10. Net wise resources used in clock region X0Y2
+------------------------------------------------
+
++-------------+-------------+-------+-----------+----------+---------+-----------+---------+---------+-----+-------+----------+------------------+
+| Source Type | BUFHCE Site | Fixed | MMCM Pins | PLL Pins | GT Pins | BRAM Pins | ILOGICs | OLOGICs | FFs | LUTMs | DSP48E1s |  Clock Net Name  |
++-------------+-------------+-------+-----------+----------+---------+-----------+---------+---------+-----+-------+----------+------------------+
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |   3 |     0 |        0 | R1/inst/clk_out6 |
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |   8 |     0 |        0 | R1/inst/clk_out1 |
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |  16 |     0 |        0 | R1/inst/clk_out2 |
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |  16 |     0 |        0 | R1/inst/clk_out4 |
+| BUFG        |     ---     |   no  |         0 |        0 |       0 |         0 |       0 |       0 |  16 |     0 |        0 | R1/inst/clk_out7 |
++-------------+-------------+-------+-----------+----------+---------+-----------+---------+---------+-----+-------+----------+------------------+
+
+
+11. Net wise resources used in clock region X1Y2
+------------------------------------------------
+
++-------------+-------------+-------+-----------+----------+---------+-----------+---------+---------+-----+-------+----------+--------------------------------+
+| Source Type | BUFHCE Site | Fixed | MMCM Pins | PLL Pins | GT Pins | BRAM Pins | ILOGICs | OLOGICs | FFs | LUTMs | DSP48E1s |         Clock Net Name         |
++-------------+-------------+-------+-----------+----------+---------+-----------+---------+---------+-----+-------+----------+--------------------------------+
+| BUFG        |     ---     |   no  |         1 |        0 |       0 |         0 |       0 |       0 |   0 |     0 |        0 | R3/inst/clkfbout_buf_clk_wiz_2 |
++-------------+-------------+-------+-----------+----------+---------+-----------+---------+---------+-----+-------+----------+--------------------------------+
+
+
+
+# Location of BUFG Primitives 
+set_property LOC BUFGCTRL_X0Y0 [get_cells R1/inst/clkout1_buf]
+set_property LOC BUFGCTRL_X0Y1 [get_cells R1/inst/clkout2_buf]
+set_property LOC BUFGCTRL_X0Y2 [get_cells R1/inst/clkout3_buf]
+set_property LOC BUFGCTRL_X0Y3 [get_cells R1/inst/clkout4_buf]
+set_property LOC BUFGCTRL_X0Y4 [get_cells R1/inst/clkout5_buf]
+set_property LOC BUFGCTRL_X0Y5 [get_cells R1/inst/clkout6_buf]
+set_property LOC BUFGCTRL_X0Y6 [get_cells R1/inst/clkout7_buf]
+set_property LOC BUFGCTRL_X0Y7 [get_cells R1/inst/clkf_buf]
+set_property LOC BUFGCTRL_X0Y17 [get_cells R3/inst/clkout1_buf]
+set_property LOC BUFGCTRL_X0Y18 [get_cells R3/inst/clkout2_buf]
+set_property LOC BUFGCTRL_X0Y19 [get_cells R3/inst/clkout3_buf]
+set_property LOC BUFGCTRL_X0Y20 [get_cells R3/inst/clkout4_buf]
+set_property LOC BUFGCTRL_X0Y16 [get_cells R3/inst/clkout5_buf]
+set_property LOC BUFGCTRL_X0Y21 [get_cells R3/inst/clkf_buf]
+
+# Location of IO Clock Primitives
+
+# Location of MMCM Clock Primitives
+set_property LOC MMCME2_ADV_X1Y1 [get_cells R1/inst/mmcm_adv_inst]
+set_property LOC MMCME2_ADV_X1Y2 [get_cells R3/inst/mmcm_adv_inst]
+
+# Location of BUFH Clock Primitives
+
+# Location of BUFR Clock Primitives
+
+# Location of BUFMR Clock Primitives
+
+# Location of PLL Clock Primitives
+
+# Location of IO Primitives which is load of clock spine
+set_property LOC IOB_X0Y59 [get_cells OBUF_2]
+
+# Location of clock ports
+set_property LOC IOB_X1Y126 [get_ports Clk]
+
+# Clock net "D/Q" driven by instance "D/Clk_tmp_reg" located at site "SLICE_X0Y98"
+#startgroup
+create_pblock CLKAG_D/Q
+add_cells_to_pblock [get_pblocks  CLKAG_D/Q] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL && NAME!=OBUF_2} -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="D/Q"}]]]
+resize_pblock [get_pblocks CLKAG_D/Q] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "R1/inst/clk_out1" driven by instance "R1/inst/clkout1_buf" located at site "BUFGCTRL_X0Y0"
+#startgroup
+create_pblock CLKAG_R1/inst/clk_out1
+add_cells_to_pblock [get_pblocks  CLKAG_R1/inst/clk_out1] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="R1/inst/clk_out1"}]]]
+resize_pblock [get_pblocks CLKAG_R1/inst/clk_out1] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "R1/inst/clk_out2" driven by instance "R1/inst/clkout2_buf" located at site "BUFGCTRL_X0Y1"
+#startgroup
+create_pblock CLKAG_R1/inst/clk_out2
+add_cells_to_pblock [get_pblocks  CLKAG_R1/inst/clk_out2] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="R1/inst/clk_out2"}]]]
+resize_pblock [get_pblocks CLKAG_R1/inst/clk_out2] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "R1/inst/clk_out3" driven by instance "R1/inst/clkout3_buf" located at site "BUFGCTRL_X0Y2"
+#startgroup
+create_pblock CLKAG_R1/inst/clk_out3
+add_cells_to_pblock [get_pblocks  CLKAG_R1/inst/clk_out3] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="R1/inst/clk_out3"}]]]
+resize_pblock [get_pblocks CLKAG_R1/inst/clk_out3] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "R1/inst/clk_out4" driven by instance "R1/inst/clkout4_buf" located at site "BUFGCTRL_X0Y3"
+#startgroup
+create_pblock CLKAG_R1/inst/clk_out4
+add_cells_to_pblock [get_pblocks  CLKAG_R1/inst/clk_out4] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="R1/inst/clk_out4"}]]]
+resize_pblock [get_pblocks CLKAG_R1/inst/clk_out4] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "R1/inst/clk_out5" driven by instance "R1/inst/clkout5_buf" located at site "BUFGCTRL_X0Y4"
+#startgroup
+create_pblock CLKAG_R1/inst/clk_out5
+add_cells_to_pblock [get_pblocks  CLKAG_R1/inst/clk_out5] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="R1/inst/clk_out5"}]]]
+resize_pblock [get_pblocks CLKAG_R1/inst/clk_out5] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "R1/inst/clk_out6" driven by instance "R1/inst/clkout6_buf" located at site "BUFGCTRL_X0Y5"
+#startgroup
+create_pblock CLKAG_R1/inst/clk_out6
+add_cells_to_pblock [get_pblocks  CLKAG_R1/inst/clk_out6] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="R1/inst/clk_out6"}]]]
+resize_pblock [get_pblocks CLKAG_R1/inst/clk_out6] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "R1/inst/clk_out7" driven by instance "R1/inst/clkout7_buf" located at site "BUFGCTRL_X0Y6"
+#startgroup
+create_pblock CLKAG_R1/inst/clk_out7
+add_cells_to_pblock [get_pblocks  CLKAG_R1/inst/clk_out7] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="R1/inst/clk_out7"}]]]
+resize_pblock [get_pblocks CLKAG_R1/inst/clk_out7] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "R3/inst/clk_out1" driven by instance "R3/inst/clkout1_buf" located at site "BUFGCTRL_X0Y17"
+#startgroup
+create_pblock CLKAG_R3/inst/clk_out1
+add_cells_to_pblock [get_pblocks  CLKAG_R3/inst/clk_out1] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="R3/inst/clk_out1"}]]]
+resize_pblock [get_pblocks CLKAG_R3/inst/clk_out1] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "R3/inst/clk_out2" driven by instance "R3/inst/clkout2_buf" located at site "BUFGCTRL_X0Y18"
+#startgroup
+create_pblock CLKAG_R3/inst/clk_out2
+add_cells_to_pblock [get_pblocks  CLKAG_R3/inst/clk_out2] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="R3/inst/clk_out2"}]]]
+resize_pblock [get_pblocks CLKAG_R3/inst/clk_out2] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "R3/inst/clk_out3" driven by instance "R3/inst/clkout3_buf" located at site "BUFGCTRL_X0Y19"
+#startgroup
+create_pblock CLKAG_R3/inst/clk_out3
+add_cells_to_pblock [get_pblocks  CLKAG_R3/inst/clk_out3] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="R3/inst/clk_out3"}]]]
+resize_pblock [get_pblocks CLKAG_R3/inst/clk_out3] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "R3/inst/clk_out4" driven by instance "R3/inst/clkout4_buf" located at site "BUFGCTRL_X0Y20"
+#startgroup
+create_pblock CLKAG_R3/inst/clk_out4
+add_cells_to_pblock [get_pblocks  CLKAG_R3/inst/clk_out4] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="R3/inst/clk_out4"}]]]
+resize_pblock [get_pblocks CLKAG_R3/inst/clk_out4] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3}
+#endgroup
+
+# Clock net "R3/inst/clk_out5" driven by instance "R3/inst/clkout5_buf" located at site "BUFGCTRL_X0Y16"
+#startgroup
+create_pblock CLKAG_R3/inst/clk_out5
+add_cells_to_pblock [get_pblocks  CLKAG_R3/inst/clk_out5] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="R3/inst/clk_out5"}]]]
+resize_pblock [get_pblocks CLKAG_R3/inst/clk_out5] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "m1/n_0_m_reg_i_2" driven by instance "m1/m_reg_i_2" located at site "SLICE_X4Y85"
+#startgroup
+create_pblock CLKAG_m1/n_0_m_reg_i_2
+add_cells_to_pblock [get_pblocks  CLKAG_m1/n_0_m_reg_i_2] [get_cells  -filter { IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="m1/n_0_m_reg_i_2"}]]]
+resize_pblock [get_pblocks CLKAG_m1/n_0_m_reg_i_2] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup

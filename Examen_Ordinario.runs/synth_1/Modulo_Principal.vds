@@ -1,0 +1,408 @@
+#-----------------------------------------------------------
+# Vivado v2014.2 (64-bit)
+# SW Build 932637 on Wed Jun 11 13:33:10 MDT 2014
+# IP Build 924643 on Fri May 30 09:20:16 MDT 2014
+# Start of session at: Mon Jun 24 11:16:52 2024
+# Process ID: 19360
+# Log file: C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/Modulo_Principal.vds
+# Journal file: C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source Modulo_Principal.tcl
+# set_param gui.test TreeTableDev
+# set_msg_config -id {HDL 9-1061} -limit 100000
+# set_msg_config -id {HDL 9-1654} -limit 100000
+# set_msg_config -id {Labtools 27-147} -limit 4294967295
+# create_project -in_memory -part xc7a100tcsg324-1
+CRITICAL WARNING: [Board 49-4] Problem parsing board_part file - C:/Xilinx/Vivado/2014.2/data/boards/board_parts/kintex7/kc705/0.9/board_part.xml, The board part 'xc7k325tffg900-2' is either not supported or invalid.
+CRITICAL WARNING: [Board 49-4] Problem parsing board_part file - C:/Xilinx/Vivado/2014.2/data/boards/board_parts/kintex7/kc705/1.0/board_part.xml, The board part 'xc7k325tffg900-2' is either not supported or invalid.
+CRITICAL WARNING: [Board 49-4] Problem parsing board_part file - C:/Xilinx/Vivado/2014.2/data/boards/board_parts/zynq/zc706/0.9/board_part.xml, The board part 'xc7z045ffg900-2' is either not supported or invalid.
+CRITICAL WARNING: [Board 49-4] Problem parsing board_part file - C:/Xilinx/Vivado/2014.2/data/boards/board_parts/zynq/zc706/1.0/board_part.xml, The board part 'xc7z045ffg900-2' is either not supported or invalid.
+# set_property target_language Verilog [current_project]
+# set_param project.compositeFile.enableAutoGeneration 0
+# set_property default_lib xil_defaultlib [current_project]
+# add_files -quiet C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/clk_wiz_0_synth_1/clk_wiz_0.dcp
+# set_property used_in_implementation false [get_files C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/clk_wiz_0_synth_1/clk_wiz_0.dcp]
+# add_files -quiet C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/c_counter_binary_0_synth_1/c_counter_binary_0.dcp
+# set_property used_in_implementation false [get_files C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/c_counter_binary_0_synth_1/c_counter_binary_0.dcp]
+# add_files -quiet C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/clk_wiz_2_synth_1/clk_wiz_2.dcp
+# set_property used_in_implementation false [get_files C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/clk_wiz_2_synth_1/clk_wiz_2.dcp]
+# read_verilog -library xil_defaultlib C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v
+WARNING: [filemgmt 20-1763] Vivado Synthesis ignores library specification for Verilog or SystemVerilog files. [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v]
+# read_xdc C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/constrs_1/imports/tutorial/Nexys4DDR_Master.xdc
+# set_property used_in_implementation false [get_files C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/constrs_1/imports/tutorial/Nexys4DDR_Master.xdc]
+# read_xdc dont_buffer.xdc
+# set_property used_in_implementation false [get_files dont_buffer.xdc]
+# set_param synth.vivado.isSynthRun true
+# set_property webtalk.parent_dir C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.cache/wt [current_project]
+# set_property parent.project_dir C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario [current_project]
+# catch { write_hwdef -file Modulo_Principal.hwdef }
+INFO: [Vivado_Tcl 4-279] hardware handoff file cannot be generated as there is no block diagram instance in the design
+# synth_design -top Modulo_Principal -part xc7a100tcsg324-1
+Command: synth_design -top Modulo_Principal -part xc7a100tcsg324-1
+
+Starting synthesis...
+
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 223.621 ; gain = 93.539
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Modulo_Principal' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:23]
+INFO: [Synth 8-638] synthesizing module 'clk_wiz_0' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/.Xil/Vivado-19360-JM/realtime/clk_wiz_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'clk_wiz_0' (1#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/.Xil/Vivado-19360-JM/realtime/clk_wiz_0_stub.v:6]
+INFO: [Synth 8-638] synthesizing module 'clk_wiz_2' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/.Xil/Vivado-19360-JM/realtime/clk_wiz_2_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'clk_wiz_2' (2#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/.Xil/Vivado-19360-JM/realtime/clk_wiz_2_stub.v:6]
+INFO: [Synth 8-638] synthesizing module 'D_Do' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:88]
+INFO: [Synth 8-256] done synthesizing module 'D_Do' (3#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:88]
+INFO: [Synth 8-638] synthesizing module 'D_Re' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:164]
+INFO: [Synth 8-256] done synthesizing module 'D_Re' (4#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:164]
+INFO: [Synth 8-638] synthesizing module 'D_Mi' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:107]
+INFO: [Synth 8-256] done synthesizing module 'D_Mi' (5#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:107]
+INFO: [Synth 8-638] synthesizing module 'D_Fa' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:183]
+INFO: [Synth 8-256] done synthesizing module 'D_Fa' (6#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:183]
+INFO: [Synth 8-638] synthesizing module 'D_Sol' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:69]
+INFO: [Synth 8-256] done synthesizing module 'D_Sol' (7#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:69]
+INFO: [Synth 8-638] synthesizing module 'D_La' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:145]
+INFO: [Synth 8-256] done synthesizing module 'D_La' (8#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:145]
+INFO: [Synth 8-638] synthesizing module 'D_Si' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:126]
+INFO: [Synth 8-256] done synthesizing module 'D_Si' (9#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:126]
+INFO: [Synth 8-638] synthesizing module 'D_DO_C' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:202]
+INFO: [Synth 8-256] done synthesizing module 'D_DO_C' (10#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:202]
+INFO: [Synth 8-638] synthesizing module 'D_RE_C' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:221]
+INFO: [Synth 8-256] done synthesizing module 'D_RE_C' (11#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:221]
+INFO: [Synth 8-638] synthesizing module 'D_MI_C' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:240]
+INFO: [Synth 8-256] done synthesizing module 'D_MI_C' (12#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:240]
+INFO: [Synth 8-638] synthesizing module 'D_FA_C' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:259]
+INFO: [Synth 8-256] done synthesizing module 'D_FA_C' (13#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:259]
+INFO: [Synth 8-638] synthesizing module 'Duracion' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:278]
+INFO: [Synth 8-256] done synthesizing module 'Duracion' (14#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:278]
+INFO: [Synth 8-638] synthesizing module 'c_counter_binary_0' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/.Xil/Vivado-19360-JM/realtime/c_counter_binary_0_stub.v:7]
+INFO: [Synth 8-256] done synthesizing module 'c_counter_binary_0' (15#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/.Xil/Vivado-19360-JM/realtime/c_counter_binary_0_stub.v:7]
+INFO: [Synth 8-638] synthesizing module 'M_ROM' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:332]
+INFO: [Synth 8-3876] $readmem data file 'Cancion.txt' is read successfully [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:340]
+INFO: [Synth 8-256] done synthesizing module 'M_ROM' (16#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:332]
+INFO: [Synth 8-638] synthesizing module 'mux3bits' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:297]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:315]
+WARNING: [Synth 8-567] referenced signal 'DO' should be on the sensitivity list [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:313]
+WARNING: [Synth 8-567] referenced signal 'RE' should be on the sensitivity list [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:313]
+WARNING: [Synth 8-567] referenced signal 'MI' should be on the sensitivity list [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:313]
+WARNING: [Synth 8-567] referenced signal 'FA' should be on the sensitivity list [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:313]
+WARNING: [Synth 8-567] referenced signal 'SOL' should be on the sensitivity list [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:313]
+WARNING: [Synth 8-567] referenced signal 'LA' should be on the sensitivity list [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:313]
+WARNING: [Synth 8-567] referenced signal 'SI' should be on the sensitivity list [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:313]
+WARNING: [Synth 8-567] referenced signal 'DO_C' should be on the sensitivity list [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:313]
+WARNING: [Synth 8-567] referenced signal 'RE_C' should be on the sensitivity list [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:313]
+WARNING: [Synth 8-567] referenced signal 'MI_C' should be on the sensitivity list [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:313]
+WARNING: [Synth 8-567] referenced signal 'FA_C' should be on the sensitivity list [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:313]
+INFO: [Synth 8-256] done synthesizing module 'mux3bits' (17#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:297]
+INFO: [Synth 8-256] done synthesizing module 'Modulo_Principal' (18#1) [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:23]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 257.449 ; gain = 127.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Optimization
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+Loading clock regions from C:/Xilinx/Vivado/2014.2/data\parts/xilinx/artix7/artix7/xc7a100t/ClockRegion.xml
+Loading clock buffers from C:/Xilinx/Vivado/2014.2/data\parts/xilinx/artix7/artix7/xc7a100t/ClockBuffers.xml
+Loading clock placement rules from C:/Xilinx/Vivado/2014.2/data/parts/xilinx/artix7/ClockPlacerRules.xml
+Loading package pin functions from C:/Xilinx/Vivado/2014.2/data\parts/xilinx/artix7/PinFunctions.xml...
+Loading package from C:/Xilinx/Vivado/2014.2/data\parts/xilinx/artix7/artix7/xc7a100t/csg324/Package.xml
+Loading io standards from C:/Xilinx/Vivado/2014.2/data\./parts/xilinx/artix7/IOStandards.xml
+Loading device configuration modes from C:/Xilinx/Vivado/2014.2/data\parts/xilinx/artix7/ConfigModes.xml
+
+Processing XDC Constraints
+Parsing XDC File [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/.Xil/Vivado-19360-JM/dcp/clk_wiz_0_in_context.xdc] for cell 'R1'
+Finished Parsing XDC File [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/.Xil/Vivado-19360-JM/dcp/clk_wiz_0_in_context.xdc] for cell 'R1'
+Parsing XDC File [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/.Xil/Vivado-19360-JM/dcp_3/clk_wiz_2_in_context.xdc] for cell 'R3'
+Finished Parsing XDC File [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/.Xil/Vivado-19360-JM/dcp_3/clk_wiz_2_in_context.xdc] for cell 'R3'
+Parsing XDC File [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/constrs_1/imports/tutorial/Nexys4DDR_Master.xdc]
+Finished Parsing XDC File [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/constrs_1/imports/tutorial/Nexys4DDR_Master.xdc]
+Parsing XDC File [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/dont_buffer.xdc]
+Finished Parsing XDC File [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/dont_buffer.xdc]
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+---------------------------------------------------------------------------------
+Start RTL Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 465.902 ; gain = 335.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property BUFFER_TYPE = NONE for Locked. (constraint file  C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/dont_buffer.xdc, line 4).
+Applied set_property BUFFER_TYPE = NONE for CE. (constraint file  C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/dont_buffer.xdc, line 5).
+Applied set_property BUFFER_TYPE = NONE for TH. (constraint file  C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/dont_buffer.xdc, line 5).
+Applied set_property BUFFER_TYPE = NONE for Q. (constraint file  C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/dont_buffer.xdc, line 5).
+Applied set_property BUFFER_TYPE = NONE for Clk. (constraint file  C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/dont_buffer.xdc, line 6).
+Applied set_property BUFFER_TYPE = NONE for Reset. (constraint file  C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/dont_buffer.xdc, line 6).
+Applied set_property BUFFER_TYPE = NONE for Locked2. (constraint file  C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/synth_1/dont_buffer.xdc, line 6).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 465.902 ; gain = 335.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 465.902 ; gain = 335.820
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-327] inferring latch for variable 'm_reg' [C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.srcs/sources_1/new/Modulo_Principal.v:316]
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 12    
++---Muxes : 
+	  13 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module Modulo_Principal 
+Detailed RTL Component Info : 
+Module D_Do 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module D_Re 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module D_Mi 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module D_Fa 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module D_Sol 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module D_La 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module D_Si 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module D_DO_C 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module D_RE_C 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module D_MI_C 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module D_FA_C 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module Duracion 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+Module M_ROM 
+Detailed RTL Component Info : 
+Module mux3bits 
+Detailed RTL Component Info : 
++---Muxes : 
+	  13 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+Workers Ready, Starting Parallel Section  : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 485.262 ; gain = 355.180
+---------------------------------------------------------------------------------
+Start Cross Boundary Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 485.266 ; gain = 355.184
+---------------------------------------------------------------------------------
+Finished Parallel Reinfer  : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 485.266 ; gain = 355.184
+---------------------------------------------------------------------------------
+Start RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 494.703 ; gain = 364.621
+---------------------------------------------------------------------------------
+Finished Parallel Area Opt  : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 494.703 ; gain = 364.621
+Finished Parallel Section  : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 494.703 ; gain = 364.621
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-565] redefining clock 'Clk'
+INFO: Moved 12 constraints on hierarchical pins to their respective driving/loading pins
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:24 . Memory (MB): peak = 540.781 ; gain = 410.699
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:24 . Memory (MB): peak = 540.781 ; gain = 410.699
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:21 ; elapsed = 00:00:25 . Memory (MB): peak = 552.148 ; gain = 422.066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:21 ; elapsed = 00:00:25 . Memory (MB): peak = 552.148 ; gain = 422.066
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:21 ; elapsed = 00:00:25 . Memory (MB): peak = 552.148 ; gain = 422.066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:21 ; elapsed = 00:00:25 . Memory (MB): peak = 552.148 ; gain = 422.066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-------------------+----------+
+|      |BlackBox name      |Instances |
++------+-------------------+----------+
+|1     |clk_wiz_0          |         1|
+|2     |clk_wiz_2          |         1|
+|3     |c_counter_binary_0 |         1|
++------+-------------------+----------+
+
+Report Cell Usage: 
++------+-------------------+------+
+|      |Cell               |Count |
++------+-------------------+------+
+|1     |c_counter_binary_0 |     1|
+|2     |clk_wiz_0          |     1|
+|3     |clk_wiz_2          |     1|
+|4     |CARRY4             |    50|
+|5     |LUT1               |   187|
+|6     |LUT2               |     9|
+|7     |LUT3               |     2|
+|8     |LUT4               |     6|
+|9     |LUT5               |    16|
+|10    |LUT6               |    48|
+|11    |MUXF7              |     3|
+|12    |FDRE               |   199|
+|13    |LD                 |     1|
+|14    |OBUF               |     1|
++------+-------------------+------+
+
+Report Instance Areas: 
++------+---------+---------+------+
+|      |Instance |Module   |Cells |
++------+---------+---------+------+
+|1     |top      |         |   545|
+|2     |  D      |Duracion |    60|
+|3     |  D1     |D_Do     |    41|
+|4     |  D10    |D_MI_C   |    42|
+|5     |  D11    |D_FA_C   |    39|
+|6     |  D2     |D_Re     |    40|
+|7     |  D3     |D_Mi     |    40|
+|8     |  D4     |D_Fa     |    41|
+|9     |  D5     |D_Sol    |    40|
+|10    |  D6     |D_La     |    40|
+|11    |  D7     |D_Si     |    39|
+|12    |  D8     |D_DO_C   |    40|
+|13    |  D9     |D_RE_C   |    40|
+|14    |  m1     |mux3bits |    19|
++------+---------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:25 . Memory (MB): peak = 552.148 ; gain = 422.066
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 2 warnings.
+Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:25 . Memory (MB): peak = 552.148 ; gain = 422.066
+INFO: [Netlist 29-17] Analyzing 51 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Opt 31-140] Inserted 0 IBUFs to IO ports without IO buffers.
+INFO: [Opt 31-141] Inserted 0 OBUFs to IO ports without IO buffers.
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  LD => LDCE: 1 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+47 Infos, 13 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:25 . Memory (MB): peak = 553.324 ; gain = 374.094
+# write_checkpoint Modulo_Principal.dcp
+# report_utilization -file Modulo_Principal_utilization_synth.rpt -pb Modulo_Principal_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.048 . Memory (MB): peak = 553.324 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Mon Jun 24 11:17:18 2024...

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1719249410">
+  <File Type="RUN-CONSTRS" Name="$PDATADIR/runs/impl_1/constrs_in.xml"/>
+  <File Type="PWROPT-DCP" Name="Modulo_Principal_pwropt.dcp"/>
+  <File Type="RUN-STRAT" Name="$PDATADIR/runs/impl_1/impl_1.psg"/>
+  <File Type="OPT-DRC" Name="Modulo_Principal_drc_opted.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="Modulo_Principal_timing_summary_routed.pb"/>
+  <File Type="PA-TCL" Name="Modulo_Principal.tcl"/>
+  <File Type="OPT-DCP" Name="Modulo_Principal_opt.dcp"/>
+  <File Type="PWROPT-DRC" Name="Modulo_Principal_drc_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="Modulo_Principal_placed.dcp"/>
+  <File Type="PLACE-IO" Name="Modulo_Principal_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="Modulo_Principal_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="Modulo_Principal_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="Modulo_Principal_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="Modulo_Principal_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="Modulo_Principal_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="Modulo_Principal_incremental_reuse_pre_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="Modulo_Principal_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="Modulo_Principal_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="Modulo_Principal_drc_physopted.rpt"/>
+  <File Type="ROUTE-DCP" Name="Modulo_Principal_routed.dcp"/>
+  <File Type="ROUTE-DRC" Name="Modulo_Principal_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="Modulo_Principal_drc_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="Modulo_Principal_power_routed.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="Modulo_Principal_power_summary_routed.pb"/>
+  <File Type="ROUTE-STATUS" Name="Modulo_Principal_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="Modulo_Principal_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="Modulo_Principal_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-SIMILARITY" Name="Modulo_Principal_incremental_reuse_routed.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="Modulo_Principal_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="Modulo_Principal_timing_summary_postroute_physopted.rpt"/>
+  <File Type="RDI-RDI" Name="Modulo_Principal.vdi"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="Modulo_Principal_timing_summary_postroute_physopted.pb"/>
+  <File Type="BG-BIT" Name="Modulo_Principal.bit"/>
+  <File Type="BG-BIN" Name="Modulo_Principal.bin"/>
+  <File Type="BITSTR-MSK" Name="Modulo_Principal.msk"/>
+  <File Type="BITSTR-RBT" Name="Modulo_Principal.rbt"/>
+  <File Type="BITSTR-NKY" Name="Modulo_Principal.nky"/>
+  <File Type="BITSTR-BMM" Name="Modulo_Principal_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="Modulo_Principal.mmi"/>
+  <File Type="BITSTR-SYSDEF" Name="Modulo_Principal.sysdef"/>
+  <File Type="BG-BGN" Name="Modulo_Principal.bgn"/>
+  <File Type="BG-DRC" Name="Modulo_Principal.drc"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/tutorial/Nexys4DDR_Master.xdc">
+      <FileInfo>
+        <Attr Name="Library" Val="xil_defaultlib"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../../Downloads/Practicas_sources/Practicas_sources/tutorial/Nexys4DDR_Master.xdc"/>
+        <Attr Name="ImportTime" Val="1710519952"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TargetConstrsFile" Val="$PSRCDIR/constrs_1/imports/tutorial/Nexys4DDR_Master.xdc"/>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2014"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="clk_wiz_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="c_counter_binary_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="clk_wiz_2"/>
+</GenRun>

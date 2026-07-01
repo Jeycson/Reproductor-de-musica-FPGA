@@ -1,0 +1,10 @@
+#-----------------------------------------------------------
+# Vivado v2014.2 (64-bit)
+# SW Build 932637 on Wed Jun 11 13:33:10 MDT 2014
+# IP Build 924643 on Fri May 30 09:20:16 MDT 2014
+# Start of session at: Mon Jun 24 11:17:21 2024
+# Process ID: 4364
+# Log file: C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/impl_1/Modulo_Principal.vdi
+# Journal file: C:/Users/jeycs/Downloads/Examen_Ordinario333333/Examen_Ordinario/Examen_Ordinario.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source Modulo_Principal.tcl -notrace
